@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "agid-ocean-index-repository-manifest-v0.1",
+  "repository": "agid-arctic",
+  "kind": "ocean-index",
+  "owner": "dawnportinfo-design",
+  "canonicalDomain": "ocean",
+  "ocean": "arctic",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-ocean-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T05:44:35.474Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "proofSecrets": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-arctic-arctic-ocean",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "arctic-ocean",
+      "seaName": "Arctic Ocean",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-baffin-bay",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "baffin-bay",
+      "seaName": "Baffin Bay",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-barents-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "barents-sea",
+      "seaName": "Barents Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-beaufort-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "beaufort-sea",
+      "seaName": "Beaufort Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-chukchi-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "chukchi-sea",
+      "seaName": "Chukchi Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-davis-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "davis-strait",
+      "seaName": "Davis Strait",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-denmark-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "denmark-strait",
+      "seaName": "Denmark Strait",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-east-siberian-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "east-siberian-sea",
+      "seaName": "East Siberian Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-greenland-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "greenland-sea",
+      "seaName": "Greenland Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-hudson-bay",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "hudson-bay",
+      "seaName": "Hudson Bay",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-hudson-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "hudson-strait",
+      "seaName": "Hudson Strait",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-kara-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "kara-sea",
+      "seaName": "Kara Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-laptev-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "laptev-sea",
+      "seaName": "Laptev Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-lincoln-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "lincoln-sea",
+      "seaName": "Lincoln Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-norwegian-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "norwegian-sea",
+      "seaName": "Norwegian Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-arctic-white-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "white-sea",
+      "seaName": "White Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "agid-ocean-related-repositories-v0.1",
+  "repository": "agid-arctic",
+  "relatedRepositories": [
+    {
+      "repository": "agid-arctic-arctic-ocean",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "arctic-ocean",
+      "seaName": "Arctic Ocean",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 90,
+        "s": 65,
+        "w": -180,
+        "e": 180
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Arctic Ocean; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-baffin-bay",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "baffin-bay",
+      "seaName": "Baffin Bay",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 78,
+        "s": 65,
+        "w": -78,
+        "e": -50
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Baffin Bay; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-barents-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "barents-sea",
+      "seaName": "Barents Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": 20,
+        "e": 60
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Barents Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-beaufort-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "beaufort-sea",
+      "seaName": "Beaufort Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": -170,
+        "e": -120
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Beaufort Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-chukchi-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "chukchi-sea",
+      "seaName": "Chukchi Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": -180,
+        "e": -155
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Chukchi Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-davis-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "davis-strait",
+      "seaName": "Davis Strait",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 70,
+        "s": 60,
+        "w": -65,
+        "e": -50
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Davis Strait; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-denmark-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "denmark-strait",
+      "seaName": "Denmark Strait",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 70,
+        "s": 65,
+        "w": -35,
+        "e": -25
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Denmark Strait; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-east-siberian-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "east-siberian-sea",
+      "seaName": "East Siberian Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": 130,
+        "e": 180
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for East Siberian Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-greenland-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "greenland-sea",
+      "seaName": "Greenland Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": -130,
+        "e": 15
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Greenland Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-hudson-bay",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "hudson-bay",
+      "seaName": "Hudson Bay",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 70,
+        "s": 51,
+        "w": -95,
+        "e": -70
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Hudson Bay; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-hudson-strait",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "hudson-strait",
+      "seaName": "Hudson Strait",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 63,
+        "s": 60,
+        "w": -78,
+        "e": -64
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Hudson Strait; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-kara-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "kara-sea",
+      "seaName": "Kara Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": 55,
+        "e": 105
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Kara Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-laptev-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "laptev-sea",
+      "seaName": "Laptev Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 65,
+        "w": 90,
+        "e": 145
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Laptev Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-lincoln-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "lincoln-sea",
+      "seaName": "Lincoln Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 80,
+        "w": -100,
+        "e": -10
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Lincoln Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-norwegian-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "norwegian-sea",
+      "seaName": "Norwegian Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 85,
+        "s": 60,
+        "w": -60,
+        "e": 30
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Norwegian Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-arctic-white-sea",
+      "kind": "sea-child",
+      "ocean": "arctic",
+      "seaId": "white-sea",
+      "seaName": "White Sea",
+      "parentRepository": "agid-arctic",
+      "boundary": {
+        "n": 68,
+        "s": 63,
+        "w": 32,
+        "e": 44
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for White Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    }
+  ]
+}
